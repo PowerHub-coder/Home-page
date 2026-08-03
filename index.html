@@ -236,25 +236,26 @@
         ];
 
         // All Products Data (30 Items Loop)
-        const allProductsData = [];
-        const dummyNames = ["Pro Watch X", "Blood Pressure Monitor", "Smart Band Z", "Wellness Combo", "G-Monitor Scale", "Smart Slant Scale"];
-        const dummyImages = [
-            "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300",
-            "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=300",
-            "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=300",
-            "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=300"
-        ];
-
-        for (let i = 1; i <= 30; i++) {
-            allProductsData.push({
-                id: i,
-                name: `${dummyNames[i % dummyNames.length]} #${i}`,
-                price: 450 + (i * 20),
-                regularPrice: 600 + (i * 25),
-                discount: `${15 + (i % 15)}% OFF`,
-                img: dummyImages[i % dummyImages.length]
-            });
-        }
+        const allProductsData = [
+    {
+        id: 1,
+        name: "Pro Watch X Smartwatch",
+        price: 1250,
+        regularPrice: 1500,
+        discount: "17% OFF",
+        img: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300"
+    },
+    {
+        id: 2,
+        name: "Digital Blood Pressure Monitor",
+        price: 890,
+        regularPrice: 1200,
+        discount: "26% OFF",
+        img: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=300"
+    }
+    // এভাবে কমা (,) দিয়ে যত ইচ্ছা প্রোডাক্ট যুক্ত করতে পারবেন
+];
+        
 
         // Cart State
         let cart = JSON.parse(localStorage.getItem('cartItems')) || [];
